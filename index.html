@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#174a32">
+  <meta name="description" content="Buat Twibbon TRAKTOR PKM & P2MW 2026 dari Agriculture Research and Development.">
+  <title>Twibbon TRAKTOR PKM &amp; P2MW 2026</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Agriculture Research and Development">
+      <img id="brand-logo" src="assets/logo.png" alt="Logo Agriculture Research and Development" hidden>
+      <span class="brand-mark" aria-hidden="true">🌱</span>
+      <span class="brand-name">Agriculture Research<br>and Development</span>
+    </a>
+    <span class="edition">TRAKTOR 2026</span>
+  </header>
+
+  <main id="home">
+    <section class="intro">
+      <p class="eyebrow">🌿 TRAINING KREATIVITAS &amp; INOVASI</p>
+      <h1>Siap jadi bagian dari<br><span>TRAKTOR PKM &amp; P2MW?</span></h1>
+      <p class="intro-copy">Pasang fotomu, atur posisinya, dan bagikan semangatmu untuk menciptakan inovasi.</p>
+    </section>
+
+    <section class="workspace" aria-label="Generator Twibbon">
+      <div class="preview-card">
+        <div class="card-heading"><div><span class="step">01</span><h2>Pratinjau Twibbon</h2></div><span class="resolution">3234 × 4306 px</span></div>
+        <div class="preview-wrap" id="preview-wrap">
+          <canvas id="result" width="3234" height="4306" aria-label="Pratinjau hasil Twibbon"></canvas>
+          <div class="empty-state" id="empty-state"><span class="empty-icon">✳</span><strong>Pratinjau Twibbon</strong><span>Unggah foto dan frame untuk mulai</span></div>
+        </div>
+        <p class="preview-hint">Geser foto pada pratinjau untuk mengatur posisinya. Gunakan slider untuk memperbesar atau memperkecil.</p>
+      </div>
+
+      <aside class="controls-card">
+        <div class="card-heading"><div><span class="step">02</span><h2>Atur fotomu</h2></div></div>
+        <label class="upload-box" for="photo-input"><span class="upload-icon">↑</span><span><strong>Pilih foto</strong><small>JPG, PNG, atau WEBP</small></span><input id="photo-input" type="file" accept="image/*"></label>
+        <div class="field">
+          <label for="zoom">Ukuran foto <output id="zoom-value">100%</output></label>
+          <input id="zoom" type="range" min="70" max="220" value="100" step="1" disabled>
+        </div>
+        <button id="reset-photo" class="button button-soft" type="button" disabled>Atur ulang posisi</button>
+        <div class="divider"></div>
+        <details class="asset-details">
+          <summary>Pengaturan aset (opsional)</summary>
+          <label class="asset-field">File frame PNG <input id="frame-input" type="file" accept="image/png,image/*"></label>
+          <label class="asset-field">File logo PNG <input id="logo-input" type="file" accept="image/png,image/*"></label>
+          <p>Untuk website publik, simpan aset sebagai <code>assets/frame.png</code> dan <code>assets/logo.png</code>.</p>
+        </details>
+        <button id="download" class="button button-primary" type="button" disabled><span>↓</span> Unduh Twibbon PNG</button>
+        <p class="privacy-note">Foto diproses langsung di browser dan tidak diunggah ke server.</p>
+      </aside>
+    </section>
+
+    <section class="caption-section">
+      <div class="caption-title"><div><span class="step">03</span><h2>Caption untuk dibagikan</h2></div><span class="caption-badge">SIAP DISALIN</span></div>
+      <div class="caption-card">
+        <pre id="caption">🚜🌱 I'M READY TO BE PART OF TRAKTOR PKM &amp; P2MW 2026!
+
+Halo, Sobat RnD! 👋
+
+Saya [Nama], [Prodi], siap menjadi bagian dari TRAKTOR PKM &amp; P2MW 2026 (Training Kreator Program Kreativitas Mahasiswa &amp; Program Pembinaan Mahasiswa Wirausaha).
+
+Saatnya belajar, mengembangkan ide, mengasah kreativitas, dan menciptakan inovasi!
+
+Let's turn ideas into innovations! 🚀🌱
+
+#TRAKTORPKM&amp;P2MW2026 #AgricultureRnD #GoInfinityAndBeyond #PKM #P2MW</pre>
+        <button id="copy-caption" class="button button-copy" type="button"><span aria-hidden="true">▢</span> Salin caption</button>
+      </div>
+    </section>
+  </main>
+
+  <footer><span>AGRICULTURE RESEARCH AND DEVELOPMENT</span><span>From Ideas to Impact 🌱</span></footer>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
